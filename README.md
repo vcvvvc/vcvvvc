@@ -1,6 +1,4 @@
 
- <img src="img/sun.jpg" width = "1280" height = "320" alt="sun" align=center />
-
 ## Welcome :face_in_clouds: 
 
 </details>
